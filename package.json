@@ -4,14 +4,31 @@
   "description": "Locate exact text spans in edited drafts and compare strings with LCS Dice similarity.",
   "license": "MIT",
   "type": "module",
+  "keywords": [
+    "text-matching",
+    "draft",
+    "lcs",
+    "similarity",
+    "typescript"
+  ],
   "sideEffects": false,
+  "engines": {
+    "node": ">=22.18.0"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     }
   },
-  "files": ["dist", "README.zh.md", "DESIGN.md"],
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh.md",
+    "DESIGN.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "prepare": "npm run build 1>&2",
@@ -22,5 +39,17 @@
   "devDependencies": {
     "@types/node": "22.20.5",
     "typescript": "5.7.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miorin-chan/draft-match.git"
+  },
+  "homepage": "https://github.com/miorin-chan/draft-match#readme",
+  "bugs": {
+    "url": "https://github.com/miorin-chan/draft-match/issues"
   }
 }
