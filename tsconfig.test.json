@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "test",
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["test/*.test.mts"]
+}
