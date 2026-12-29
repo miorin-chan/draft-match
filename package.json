@@ -31,10 +31,10 @@
   ],
   "scripts": {
     "build": "node scripts/build.mts",
-    "prepare": "npm run build 1>&2",
+    "prepare": "pnpm run build 1>&2",
     "typecheck": "tsc -p tsconfig.test.json",
-    "test": "npm run build && node --test test/*.test.mts",
-    "check": "npm test && npm run typecheck && node scripts/build.mts --check"
+    "test": "pnpm run build && node --test test/*.test.mts",
+    "check": "pnpm test && pnpm run typecheck && node scripts/build.mts --check"
   },
   "devDependencies": {
     "@types/node": "22.20.5",
