@@ -8,4 +8,4 @@ Package-specific rules for `@miorin/draft-match`, supplementing the enclosing wo
 - Keep the public API in `src/index.ts` free of runtime dependencies, DOM types and Node ambient types.
   Exercise the built package through its public entry in `test/`.
 - Use Node.js 22.18 or newer and `pnpm install --frozen-lockfile`.
-  Run `npm run check` and `npm pack --dry-run`.
+  Run `pnpm run check` and `pnpm pack --dry-run`.
